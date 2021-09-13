@@ -4,6 +4,8 @@ After the premise with the info taken from the anime, I'll add here my choices o
 
 ## Nen premise
 
+To use NEN abilities, a person needs to use the aura, that is on a finite amount. More infos [Here](https://github.com/FrancescoScarlata/HxH-prototypes/wiki/NenUser)
+
 There are 6 types of nen (or types of aura):
 
 - enanchment (irrobustimento)
@@ -28,11 +30,17 @@ Each person has a main Nen type that can use to the full potential. The other ty
 
 To improve a type of nen, the person has to practice that type of nen. He/she/they can improve alone by using an ability of that type.
 
+The experience of a type of nen follows the same rules, where a better efficiency leads to less experience spent on that type of nen.
+
+So, if a NEN user Is an enhancer, to get to level 2 on enhancement needs X points, but to get level 2 on emission it needs 1/(1-0.6)X = 4X experience points.
+
+***
 
 
+### Design questions: 
+- A tutor may help by giving tips? (Maybe only they can show the falloff, so the person needs to go to them to see the improvements, but this seems clunky)
+- how the experience points will influence the gameplay and the way to play?
 
-Design Unknowns: 
-A tutor may help by giving tips? (Maybe only they can show the falloff, so the person needs to go to them to see the improvements, but this seems clunky)
 
 
 
