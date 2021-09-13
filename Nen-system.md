@@ -1,30 +1,39 @@
 The NEN system
 
-Here we'll talk about the 6 types of nen, and avoid for now the 4 basic stages to reach it.
+Here we'll talk about the 6 types of nen, and avoid for now the 4 basic stages to reach it. You can read more about nen here on this very good [WikiPage](https://hunterxhunter.fandom.com/wiki/Nen).
 
 After the premise with the info taken from the anime, I'll add here my choices on how design that system.
 
 ## Nen premise
 
-There are 6 types of nen (not in the actual order):
+There are 6 types of nen (or types of aura):
 
-- strength
-- manipulation
-- concreting
-- emission
-- characterization ( **this will be ignored because it follows different rules** )
-- transformation
+- enanchment (irrobustimento)
+- trasmutation (trasformazione)
+- conjuraction (concretizzazione)
+- specialization (caratterizzazione, **this will be ignored because it follows different rules** )
+- manipulation (manipolazione)
+- emission (emissione)
 
-(Figure 1: the Exagon with the 6 types of nen)
 
-Each person has a main Nen type that can use to the full potential. The other types instead are used with a lesser potential, with an efficacy that goes down the further the type is to the main ability.
+![Nen Types](https://static.wikia.nocookie.net/hunterxhunter/images/d/df/Nen_Types_Diagram.svg/revision/latest?cb=20170603225800)
 
-(Figure 2: the fall off efficacy of the other types of nen. In the center the main nen of the person. The fall off function is to define, maybe a square root of something like that)
+_(Figure 1: the Exagon with the 6 types of nen)_
+
+Each person has a main Nen type that can use to the full potential. The other types instead are used with a lesser potential, with an efficiency that goes down the further the type is to the main ability.
+
+![Conjuration Efficiency](https://static.wikia.nocookie.net/hunterxhunter/images/2/26/Conjurer_Diagram.svg/revision/latest?cb=20190629060430)
+![Nen efficiency differences](https://static.wikia.nocookie.net/hunterxhunter/images/b/bf/Nen_Level%2C_Force%2C_and_Accuracy_%282%29.png/revision/latest?cb=20190630111102)
+
+(Figure 2: the fall off efficiency of the other types of nen (starting from a conjuration main)
+
 
 To improve a type of nen, the person has to practice that type of nen. He/she/they can improve alone by using an ability of that type.
 
 
-Unknowns: 
+
+
+Design Unknowns: 
 A tutor may help by giving tips? (Maybe only they can show the falloff, so the person needs to go to them to see the improvements, but this seems clunky)
 
 
