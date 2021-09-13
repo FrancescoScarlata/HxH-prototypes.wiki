@@ -14,7 +14,7 @@ Roadmap
 
 ## Currently thinking on:
 
-[Nen System](https://github.com/FrancescoScarlata/HxH-prototypes/wiki/Nen-system)
+[Nen System](https://github.com/FrancescoScarlata/HxH-prototypes/wiki/Nen-tree-system)
 
 
 
