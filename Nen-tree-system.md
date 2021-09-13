@@ -1,4 +1,4 @@
-The NEN system
+The NEN tree system
 
 Here we'll talk about the 6 types of nen, and avoid for now the 4 basic stages to reach it. You can read more about nen here on this very good [WikiPage](https://hunterxhunter.fandom.com/wiki/Nen).
 
