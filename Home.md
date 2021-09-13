@@ -10,11 +10,12 @@ My idea is to study the men system because it's very interesting and it seems a 
 
 Roadmap
 
-Design Log
+[Change Log](https://github.com/FrancescoScarlata/HxH-prototypes/wiki/Change-Log)
 
 ## Currently thinking on:
 
-Nen system
+[Nen System](https://github.com/FrancescoScarlata/HxH-prototypes/wiki/Nen-system)
+
 
 
 
