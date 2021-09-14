@@ -34,13 +34,20 @@ The experience of a type of nen follows the same rules, where a better efficienc
 
 So, if a NEN user Is an enhancer, to get to level 2 on enhancement needs X points, but to get level 2 on emission it needs 1/(1-0.6)X = 4X experience points.
 
-***
 
+## Design choices
+
+Here I'll put the design informations about the tree system, the attributes of each node and how this might work (level up etc are not considered for now)
+
+### The tree structure
+
+It would be nice to show it as the Exagon in the anime, with each type of aura growing from the specific basic ability of level 1. To show them in a kind of hierarchy (like the six type as buttons that can clicked and only then it expands to the tree of that type of aura.
+
+
+
+
+***
 
 ### Design questions: 
 - A tutor may help by giving tips? (Maybe only they can show the falloff, so the person needs to go to them to see the improvements, but this seems clunky)
 - how the experience points will influence the gameplay and the way to play?
-
-
-
-
