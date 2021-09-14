@@ -1,0 +1,27 @@
+Here there will be some notes on the properties that a nen user has, like the aura power etc.
+
+* Properties of a nen User
+
+**  Physical strength
+
+- *AP* (attack points)
+- *DP* (defence points)
+- *SP* (Spirit Points or Sense Points, represent the Proficiency on Enhancement)
+
+** Aura Power
+
+There is an aura consumption while a fight is in progress (depends on skill and usage of other abilities like gyo). I.e. the use of Ken is a constant consumption.
+
+- *M.A.P.*: Maximum Aura Power 
+ - The total amount of Aura power stored inside a body. Can be increased by training
+- *P.A.P.* : Potential Aura Power
+ - the amount of aura a nen user can spend before passing out. 
+ - the amount of the M.A.P. that a use can use in a specific point in time.
+- *A.A.P.* : Actual Aura Power
+ - Amount of Aura that can be used in any moment (aura output)
+ - determines the efficiency of the nen user in combat situations
+ - can be improved by training
+ - lack of training on an ability can lead to a cost in aura higher than the actual force of the ability used
+
+
+
