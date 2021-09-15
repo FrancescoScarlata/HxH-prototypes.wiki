@@ -44,7 +44,19 @@ Here I'll put the design informations about the tree system, the attributes of e
 It would be nice to show it as the Exagon in the anime, with each type of aura growing from the specific basic ability of level 1. To show them in a kind of hierarchy (like the six type as buttons that can clicked and only then it expands to the tree of that type of aura.
 
 
+### The node element
 
+Each node needs to give informations about the ability, the cost to use it (that will also be the output at full xp on the skill and at 100% proficiency on the aura type).
+
+The attribures that each ability should be: 
+
+- A short description
+- A long description (with values to be replaced)
+- the values (that can vary)
+- the cost of the ability
+- type of nen used
+- current xp with the ability (with inside levels maybe?)
+- 
 
 ***
 
