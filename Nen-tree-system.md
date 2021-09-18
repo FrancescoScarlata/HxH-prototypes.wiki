@@ -59,7 +59,7 @@ The attributes that each ability should have are:
 - minimal level of that type of nen for this ability to be used
 
 Until the specific level is reached, the player cannot use the ability.
-Once the ability is unlock, the player can use the ability, but from xp 0. The player will have to use the ability to improve and be more effective
+Once the ability is unlock, the player can use the ability, but from xp 0. The player will have to use the ability to improve and be more effective.
 
 
 ***
@@ -67,3 +67,5 @@ Once the ability is unlock, the player can use the ability, but from xp 0. The p
 ### Design questions: 
 - A tutor may help by giving tips? (Maybe only they can show the falloff, so the person needs to go to them to see the improvements, but this seems clunky)
 - how the experience points will influence the gameplay and the way to play?
+- with the experience points per each ability that changes the output, how will that impact the choices of the player? Will he get annoyed to face to Practice it all over again? Or will it be just a minor ability that he uses from time to time with the other abilities? This also depends on the number of abilities actually usable (I'd imagine around 5, 6. How those will be picked up will be a very late discussion.
+
