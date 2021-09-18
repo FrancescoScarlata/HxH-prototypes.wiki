@@ -57,10 +57,15 @@ The attributes that each ability should have are:
 - type of nen used
 - current xp with the ability (with inside levels maybe?)
 - minimal level of that type of nen for this ability to be used
+- a gif showing the basic functionality of the ability (i.e. , to say that an ability can put nen on a weapon, it can show a weapon having the nen glow when activated etc)
+-icons of the ability (maybe 2 per each ability? The not full and full xp ability)
 
-Until the specific level is reached, the player cannot use the ability.
-Once the ability is unlock, the player can use the ability, but from xp 0. The player will have to use the ability to improve and be more effective.
+### phrases for How the system should work
 
+- Until the specific level is reached, the player cannot use the ability.
+- Once the ability is unlock, the player can use the ability, but from xp 0 (for the ability). The player will have to use the ability to improve and be more effective (getting XP).
+- an ability can't be used if the Actual aura power is lower than its cost. (But it can maybe picked up? In that case this part can be dealt after
+- an eff
 
 ***
 
