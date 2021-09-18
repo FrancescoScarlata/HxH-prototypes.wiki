@@ -48,15 +48,19 @@ It would be nice to show it as the Exagon in the anime, with each type of aura g
 
 Each node needs to give informations about the ability, the cost to use it (that will also be the output at full xp on the skill and at 100% proficiency on the aura type).
 
-The attribures that each ability should be: 
+The attributes that each ability should have are: 
 
-- A short description
+- A short description of what it does
 - A long description (with values to be replaced)
 - the values (that can vary)
-- the cost of the ability
+- the cost of aura of the ability
 - type of nen used
 - current xp with the ability (with inside levels maybe?)
-- 
+- minimal level of that type of nen for this ability to be used
+
+Until the specific level is reached, the player cannot use the ability.
+Once the ability is unlock, the player can use the ability, but from xp 0. The player will have to use the ability to improve and be more effective
+
 
 ***
 
