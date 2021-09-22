@@ -61,12 +61,13 @@ The attributes that each ability should have are:
 -icons of the ability (maybe 2 per each ability? The not full and full xp ability)
 - if the ability is active, passive or toggle?
 
+
 ### phrases for How the system should work
 
 - Until the specific level is reached, the player cannot use the ability.
 - Once the ability is unlock, the player can use the ability, but from xp 0 (for the ability). The player will have to use the ability to improve and be more effective (getting XP).
 - an ability can't be used if the Actual aura power is lower than its cost. (But it can maybe picked up? In that case this part can be dealt after
-- an eff
+- the current expertise on the ability is shown as a value between 0.1 and 1 (calculated as current XP /max xp for the ability). a function will check if the value is below 0.1 and return 0.1 in this case.
 
 ***
 
