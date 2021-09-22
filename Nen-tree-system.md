@@ -52,7 +52,7 @@ The attributes that each ability should have are:
 
 - A short description of what it does (no values)
 - A long description (with values to be replaced)
-- [The Values](https://github.com/FrancescoScarlata/HxH-prototypes/wiki/Nen-tree-system/Values-For-Description) (that can vary)
+- [The Values](https://github.com/FrancescoScarlata/HxH-prototypes/wiki/Values-For-Description) (that can vary)
 - the cost of aura of the ability
 - type of nen used
 - current xp with the ability (with inside levels maybe?)
