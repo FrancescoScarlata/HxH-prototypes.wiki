@@ -8,10 +8,10 @@ To use NEN abilities, a person needs to use the aura, that is on a finite amount
 
 There are 6 types of nen (or types of aura):
 
-- enanchment (irrobustimento)
+- enanchment (rafforzamento)
 - trasmutation (trasformazione)
 - conjuraction (concretizzazione)
-- specialization (caratterizzazione, **this will be ignored because it follows different rules** )
+- specialization (specializzazione, **this will be ignored because it follows different rules** )
 - manipulation (manipolazione)
 - emission (emissione)
 
@@ -50,7 +50,7 @@ Each node needs to give informations about the ability, the cost to use it (that
 
 The attributes that each ability should have are: 
 
-- A short description of what it does
+- A short description of what it does (no values)
 - A long description (with values to be replaced)
 - the values (that can vary)
 - the cost of aura of the ability
@@ -59,6 +59,7 @@ The attributes that each ability should have are:
 - minimal level of that type of nen for this ability to be used
 - a gif showing the basic functionality of the ability (i.e. , to say that an ability can put nen on a weapon, it can show a weapon having the nen glow when activated etc)
 -icons of the ability (maybe 2 per each ability? The not full and full xp ability)
+- if the ability is active, passive or toggle?
 
 ### phrases for How the system should work
 
