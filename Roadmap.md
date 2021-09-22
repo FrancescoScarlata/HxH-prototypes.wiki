@@ -5,7 +5,7 @@ Considering that in my free time i'm also playing wow, this is not going to be a
 
 Said that, i'm planning, in order, to:
 
-- [ ] define all the useful elements of a nen tree system ( 1 week may be enough, not going too much into detail) 
+- [x] define all the useful elements of a nen tree system ( 1 week may be enough, not going too much into detail) 
 - [ ] Learn about unreal 5 early access and how to use it (2 weeks probably)                                      
 - [ ] Getting some C++ knowledge (1 week for the basic stuff)                                                     
 - [ ] Getting references for the tree system, and prototyping on paper some potential trees (1 week)              
