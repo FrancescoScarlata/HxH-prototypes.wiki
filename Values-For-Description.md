@@ -23,7 +23,7 @@ NEN Efficiency
 Ability attributes:
 
 - %COST : cost of the ability
-- %XPA : experience in the ability [0,1] (0=zero xp, 1 full xp)
+- %XPA : experience in the ability [0.1 ,1] (0.1=zero xp, 1 full xp)
 
 Nen User Attributes
 
